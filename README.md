@@ -8,3 +8,5 @@ Obiective:
 • Înțelegerea principiilor fundamentale ale Git
 • Studierea bazelor Git.
 • Folosirea GitHub pentru colaborare.
+
+Cozlov Alexei
